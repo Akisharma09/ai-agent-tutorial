@@ -1,0 +1,5 @@
+# AI Agent Tutorial — Dependencies
+# Install: pip install -r requirements.txt
+
+# Session 1: LLM Fundamentals
+google-genai>=1.0.0
